@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "2SF538RVW4.com.flopfeedstudio.flopfeed"
+        ],
+        "components": [
+          {
+            "/": "/tiktok/"
+          },
+          {
+            "/": "/tiktok/*"
+          }
+        ]
+      }
+    ]
+  }
+}
